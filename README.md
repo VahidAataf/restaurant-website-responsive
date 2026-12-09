@@ -44,7 +44,7 @@ restaurant-website/
    
 3. Navigate to the project folder:
 
-   bash [cd restaurant-website]
+  cd restaurant-website
 5. Open index.html directly in your browser or serve it using a local development server (e.g., VS Code Live Server).
 
 ## Script Load Order
