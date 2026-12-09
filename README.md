@@ -40,7 +40,7 @@ restaurant-website/
 ## Setup & Usage
 1. Clone the repository:
 
-   git clone [https://github.com/VahidAataf/restaurant-website.git](https://github.com/VahidAtaf/restaurant-website-responsive.git)
+   git clone [https://github.com/VahidAataf/restaurant-website-responsive.git](https://github.com/VahidAtaf/restaurant-website-responsive.git)
    
 3. Navigate to the project folder:
 
