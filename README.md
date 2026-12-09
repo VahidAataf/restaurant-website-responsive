@@ -27,11 +27,11 @@ restaurant-website/
 └── README.md
 ```
 
-##Technologies Used
-Bootstrap v3.3.6 — Responsive 12-column grid system, navbar components, and Glyphicons.
+## Technologies Used
+- ** Bootstrap v3.3.6 — Responsive 12-column grid system, navbar components, and Glyphicons.
 
-jQuery v2.1.4 — DOM manipulation and event handling.
+- ** jQuery v2.1.4 — DOM manipulation and event handling.
 
-Custom CSS (styles_2.css) — Layout styling, media queries, and responsive hero banners.
+- ** Custom CSS (styles_2.css) — Layout styling, media queries, and responsive hero banners.
 
-Custom JS (script.js) — Mobile menu collapse handling and smooth anchor scrolling.
+- ** Custom JS (script.js) — Mobile menu collapse handling and smooth anchor scrolling.
