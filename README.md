@@ -39,10 +39,13 @@ restaurant-website/
 
 ## Setup & Usage
 1. Clone the repository:
-   git clone [https://github.com/your-username/restaurant-website.git](https://github.com/your-username/restaurant-website.git)
-2. Navigate to the project folder:
+
+   git clone [https://github.com/VahidAataf/restaurant-website.git](https://github.com/VahidAtaf/restaurant-website-responsive.git)
+   
+3. Navigate to the project folder:
+
    cd restaurant-website
-3. Open index.html directly in your browser or serve it using a local development server (e.g., VS Code Live Server).
+5. Open index.html directly in your browser or serve it using a local development server (e.g., VS Code Live Server).
 
 ## Script Load Order
 Ensure scripts are loaded at the bottom of <body> in the following order:
