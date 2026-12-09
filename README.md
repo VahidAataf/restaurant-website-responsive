@@ -1,1 +1,27 @@
-# restaurant-website-responsive
+# Responsive Restaurant Website
+
+A responsive, multi-device restaurant website built with **HTML5**, **CSS3**, **Bootstrap 3.3.6**, and **jQuery 2.1.4**.
+
+## Features
+
+- **Fully Responsive Layout:** Tailored breakpoints for Large (`≥1200px`), Medium (`992px–1199px`), Small (`768px–991px`), Extra Small (`<768px`), and Super Extra Small (`<480px`) screens.
+- **Interactive Navigation:** Collapsible mobile navigation bar with auto-close behavior on blur and link selection.
+- **Smooth Scrolling:** Smooth anchor navigation across page sections.
+- **Menu & Specials Showcase:** Dedicated tiles for the restaurant menu, daily specials, interactive map, category grids, and detailed dish listings with pricing.
+- **Custom Typography & Branding:** Styled with Google Fonts (`Oxygen` and `Lora`) alongside a custom color palette (`#61122f`, `#f6b319`, `#557c3e`).
+
+## Project Structure
+
+```text
+restaurant-website/
+├── index.html
+├── css/
+│   ├── bootstrap.css
+│   └── styles_2.css
+├── js/
+│   ├── jquery-2.1.4.min.js
+│   ├── bootstrap.min.js
+│   └── script.js
+├── fonts/
+├── images/
+└── README.md
