@@ -35,3 +35,17 @@ restaurant-website/
 - **Custom CSS (styles_2.css)** — Layout styling, media queries, and responsive hero banners.
 
 - **Custom JS (script.js)** — Mobile menu collapse handling and smooth anchor scrolling.
+
+
+## Setup & Usage
+1. Clone the repository:
+   git clone [https://github.com/your-username/restaurant-website.git](https://github.com/your-username/restaurant-website.git)
+2. Navigate to the project folder:
+   cd restaurant-website
+3. Open index.html directly in your browser or serve it using a local development server (e.g., VS Code Live Server).
+
+## Script Load Order
+Ensure scripts are loaded at the bottom of <body> in the following order:
+<script src="js/jquery-2.1.4.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/script.js"></script>
